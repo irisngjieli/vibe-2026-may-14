@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "vibe-2026-may-14",
+  "name": "vibe-2026-may-14-litter",
   "compatibility_date": "2026-05-14",
   "observability": {
     "enabled": true
